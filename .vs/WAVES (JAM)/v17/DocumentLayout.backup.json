@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|d:\\programing education\\unity\\project\\waves (jam)\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\boatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\itemobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\itemobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\cointype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cointype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\wavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\wavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\assets\\scripts\\floater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\floater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\Osean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BC5918-B6C3-6A25-32A5-8F5178314E1D}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\Osean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerInventory.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\PlayerInventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerInventory.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\PlayerInventory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerInventory.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:02:32.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:14:25.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAA3wKUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:37:22.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BoatController.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\BoatController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoatController.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\BoatController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoatController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA7wC4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T16:07:40.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ItemObject.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\ItemObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ItemObject.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\ItemObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ItemObject.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:44:28.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoinType.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\CoinType.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CoinType.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\CoinType.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CoinType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T04:57:28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WaveManager.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\WaveManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WaveManager.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\WaveManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WaveManager.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:29:57.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Floater.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\Floater.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Floater.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\Floater.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Floater.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswB0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:41:35.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Osean.cs",
+              "DocumentMoniker": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\Osean.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Osean.cs",
+              "ToolTip": "D:\\Programing Education\\Unity\\Project\\WAVES (JAM)\\Assets\\Scripts\\Osean.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Osean.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv2AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:07:39.945Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
